@@ -7,7 +7,7 @@ const Blog = () => {
   return (
     <>
       <article className="overflow-x-clip">
-        <div className="w-full max-w-[1015px] xl:ml-[188px] 2xl:mx-auto lg:w-auto xl:w-full  xl:mr-[163px] mt-16 sm:mt-24 xl:mt-[153px] mx-auto px-4 sm:px-6 lg:px-0 font-[LibreBaskerville]">
+        <div className="w-full max-w-[1015px] xl:ml-[188px] 2xl:mx-auto lg:w-auto xl:w-full  xl:mr-[163px] mt-16 sm:mt-24 xl:mt-[133px] mx-auto px-4 sm:px-6 lg:px-0 font-[LibreBaskerville]">
           <img src={HeaderLogo} alt="" className="block mx-auto" />
           <div className="mx-auto font-libre">
             <span className=" whitespace-nowrap w-full max-w-[273px] block mx-auto text-center  text-[rgba(55,75,92,1)] text-[28px] sm:text-[34px] xl:text-[36px] font-normal leading-[45px] pt-[17.18px]">

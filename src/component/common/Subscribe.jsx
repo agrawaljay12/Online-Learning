@@ -38,10 +38,10 @@ const Subscribe = () => {
     <>
       <section className="overflow-x-clip">
         <div className="w-full max-w-[569px] xl:ml-[391px] xl:mr-[406px] 2xl:mx-auto mt-16 xl:mt-[132.58px] sm:mt-[100px] mx-auto font-libre px-4 md:px-0">
-          <h1 className="w-full lg:w-[519px] h-auto lg:h-[45px] xl:text-[36px] md:text-[32px] sm:text-[28px] text-[24px] leading-tight lg:leading-none ml-[33px] mr-[17px] text-[rgba(55,75,92,1)] font-normal">
+          <h1 className="w-full lg:w-[519px] h-auto lg:h-[45px] xl:text-[36px] md:text-[32px] sm:text-[28px] text-[24px] leading-tight lg:leading-none lg:ml-[33px] lg:mr-[17px] text-center lg:text-left text-[rgba(55,75,92,1)] font-normal">
             Subscribe to Our Newsletter
           </h1>
-          <p className="text-center text-[14px] sm:text-[16px] xl:mt-[20px] md:mt-[16px] sm:mt-[14px] mt-[12px]  leading-normal lg:leading-none w-full lg:w-[518px] h-auto lg:h-[40px] text-[rgba(55,75,92,1)] font-normal ml-[33px] mr-[18px]">
+          <p className="text-center block text-[14px] sm:text-[16px] xl:mt-[20px] md:mt-[16px] sm:mt-[14px] mt-[12px]  leading-normal lg:leading-none w-full lg:w-[518px] h-auto lg:h-[40px] text-[rgba(55,75,92,1)] font-normal lg:ml-[33px] lg:mr-[18px]">
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             <br />
             eiusmod tempor incididunt ut labore et dolore magna aliqua.
