@@ -79,7 +79,7 @@ git clone https://github.com/agrawaljay12/Online-Learning.git
 Navigate to the project directory:
 
 ```bash
-cd Onile-Learning
+cd Online-Learning
 ```
 
 ## Step 2 – Installation && Setup

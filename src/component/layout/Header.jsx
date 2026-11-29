@@ -22,7 +22,7 @@ const Header = () => {
           <div className="flex items-center">
             <Link
               to={"#"}
-              className="mt-[29px] mb-3 w-[141px] h-[46px] font-bold xl:text-lg text-md font-[Lato] bg-[rgba(255,145,0,1)] py-3 text-white pl-[38px] pr-[39px] leading-none rounded-lg"
+              className="mt-[29px] mb-3 w-[141px] h-[46px] font-bold xl:text-lg text-base font-[Lato] bg-[rgba(255,145,0,1)] py-3 text-white pl-[38px] pr-[39px] leading-none rounded-lg"
             >
               Contact
             </Link>

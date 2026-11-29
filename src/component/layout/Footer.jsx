@@ -80,16 +80,16 @@ const Footer = () => {
               <div className="mt-[14.32px] border-b-[2px] border-[rgba(0,219,208,1)] w-[54px]"></div>
               <div className="flex mt-[14.56px]">
                 <a href="#">
-                  <img src={Facebook} alt="" />
+                  <img src={Facebook} alt="facebook" />
                 </a>
                 <a href="#">
-                  <img src={Linkedin} alt="" className="ml-[20.13px]" />
+                  <img src={Linkedin} alt="linkedin" className="ml-[20.13px]" />
                 </a>
                 <a href="#">
-                  <img src={Twitter} alt="" className="ml-[21.5px]" />
+                  <img src={Twitter} alt="twitter" className="ml-[21.5px]" />
                 </a>
                 <a href="#">
-                  <img src={Instagram} alt="" className="ml-[20.13px]" />
+                  <img src={Instagram} alt="instagram" className="ml-[20.13px]" />
                 </a>
               </div>
             </div>
