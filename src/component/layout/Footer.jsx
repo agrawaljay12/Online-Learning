@@ -25,48 +25,48 @@ const Footer = () => {
                   alt=""
                   className="w-[61.94px] h-[40.8px]"
                 />
-                <span className="font-[Forte] font-normal text-[26px] xl:text-[32px] md:text-[28px]  leading-[43px]">
+                <span className="font-forte font-normal text-[26px] xl:text-[32px] md:text-[28px]  leading-[43px]">
                   Online Learn
                 </span>
               </a>
-              <p className="mt-6 xl:mt-[47.29px] font-[LibreBaskerville] font-normal text-[14px] leading-[17px]">
+              <p className="mt-6 xl:mt-[47.29px] font-libre font-normal text-[14px] leading-[17px]">
                 Lorem ipsum dolor sit amet, <br /> consectetur adipiscing elit,
                 sed do <br /> eiusmod tempor
               </p>
-              <p className="mt-6 xl:mt-[36.18px] font-[LibreBaskerville] font-normal text-[14px] leading-[17px]">
+              <p className="mt-6 xl:mt-[36.18px] font-libre font-normal text-[14px] leading-[17px]">
                 © Copyright 2022 Online
               </p>
             </div>
 
             {/* Information */}
-            <div>
-              <h4 className="md:mt-18 lg:mt-14 xl:mt-[154.86px] font-[LibreBaskerville] font-normal text-[16px] leading-5">
+            <div className="font-libre">
+              <h4 className="md:mt-18 lg:mt-14 xl:mt-[154.86px]  font-normal text-[16px] leading-5">
                 Information
               </h4>
               <div className="mt-[14.32px] border-b-[2px] border-[rgba(0,219,208,1)] w-[54px]"></div>
               <ul className="list-none">
-                <li className="mt-[18.68px] text-[rgba(255,255,255,1)] font-[LibreBaskerville] font-normal text-[14px] leading-[17px]">
+                <li className="mt-[18.68px] text-[rgba(255,255,255,1)]  font-normal text-[14px] leading-[17px]">
                   <a href="#">About Us</a>
                 </li>
-                <li className="mt-[18px] text-[rgba(255,255,255,1)] font-[LibreBaskerville] font-normal text-[14px] leading-[17px]">
+                <li className="mt-[18px] text-[rgba(255,255,255,1)]  font-normal text-[14px] leading-[17px]">
                   <a href="#">Products</a>
                 </li>
-                <li className="mt-[18px] text-[rgba(255,255,255,1)] font-[LibreBaskerville] font-normal text-[14px] leading-[17px]">
+                <li className="mt-[18px] text-[rgba(255,255,255,1)]  font-normal text-[14px] leading-[17px]">
                   <a href="#">Contact Us</a>
                 </li>
-                <li className="mt-[18px] text-[rgba(255,255,255,1)] font-[LibreBaskerville] font-normal text-[14px] leading-[17px]">
+                <li className="mt-[18px] text-[rgba(255,255,255,1)]  font-normal text-[14px] leading-[17px]">
                   <a href="#">Term of Service</a>
                 </li>
               </ul>
             </div>
 
             {/* About us */}
-            <div className="lg:mt-24 xl:mt-[205.86px]">
+            <div className="lg:mt-24 xl:mt-[205.86px] font-libre">
               <ul className="list-none">
-                <li className="mt-[18.68px] font-[LibreBaskerville] font-normal text-[14px] leading-[17px]">
+                <li className="mt-[18.68px] font-normal text-[14px] leading-[17px]">
                   <a href="#">About Us</a>
                 </li>
-                <li className="mt-[18px]  font-[LibreBaskerville] font-normal text-[14px] leading-[17px]">
+                <li className="mt-[18px] font-normal text-[14px] leading-[17px]">
                   <a href="#"> Products</a>
                 </li>
               </ul>
@@ -74,7 +74,7 @@ const Footer = () => {
 
             {/* follow us */}
             <div>
-              <h4 className="md:mt-3 lg:mt-16 xl:mt-[154.86px] font-[LibreBaskerville] font-normal text-[16px] leading-5">
+              <h4 className="md:mt-3 lg:mt-16 xl:mt-[154.86px] font-libre font-normal text-[16px] leading-5">
                 Follow Us
               </h4>
               <div className="mt-[14.32px] border-b-[2px] border-[rgba(0,219,208,1)] w-[54px]"></div>

@@ -18,7 +18,7 @@ const Testimonial = () => {
               alt="Client"
               className="block mx-auto lg:mx-0 lg:ml-[321px] mt-[23.74px]"
             />
-            <h3 className="text-center font-[LibreBaskerville] font-normal xl:text-[26px] md:text-[22px] sm:text-[20px] text-[18px] leading-none h-[32px] h-auto w-full lg:text-left lg:ml-[329px] mt-[16.93px] lg:w-[119px] mt-[16.93px]">
+            <h3 className="text-center font-libre font-normal xl:text-[26px] md:text-[22px] sm:text-[20px] text-[18px] leading-none h-[32px] h-auto w-full lg:text-left lg:ml-[329px] mt-[16.93px] lg:w-[119px] mt-[16.93px]">
               Jane Doe
             </h3>
             <div className="flex justify-center lg:justify-start lg:ml-[315.85px] lg:mr-[317.27px] mt-[17.07px] w-full lg:w-[125.89px] h-[19.89px]">
@@ -38,7 +38,7 @@ const Testimonial = () => {
                 ☆
               </div>
             </div>
-            <p className=" mt-[23px] text-center text-[rgba(55,75,92,1)] font-[LibreBaskerville] font-normal xl:text-[16px] md:text-[14px] sm:text-[12px] text-[10px] leading-none xl:w-[759px] w-full xl:h-[95px] h-auto lg:mr-[21px] lg:ml-[1px]">
+            <p className=" mt-[23px] text-center text-[rgba(55,75,92,1)] font-libre font-normal xl:text-[16px] md:text-[14px] sm:text-[12px] text-[10px] leading-none xl:w-[759px] w-full xl:h-[95px] h-auto lg:mr-[21px] lg:ml-[1px]">
               Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
               eiusmod tempor incididunt <br />
               ut labore et dolore magna aliqua.Lorem ipsum dolor sit amet,

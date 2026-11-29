@@ -1,9 +1,9 @@
 @import "tailwindcss";
 
 @theme {
-  --font-lato: "Lato", system-ui, sans-serif;
-  --font-baskerville: "Libre Baskerville", Georgia, serif;
-  --font-forte: "Kaushan Script", cursive;
+  --font-lato: "Lato";
+  --font-libre: "Libre Baskerville";
+  --font-forte: "Forte";
 }
 
 html,
@@ -12,6 +12,5 @@ body,
   margin: 0;
   min-height: 100%;
   overflow-x: hidden;
-  background-color: rgba(251,251,251,1);
+  background-color: rgba(251, 251, 251, 1);
 }
-

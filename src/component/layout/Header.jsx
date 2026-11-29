@@ -15,14 +15,14 @@ const Header = () => {
               alt="HeaderLogo"
               className="w-[43px] xl:w-[44.66px] xl:h-[29.42px]"
             />
-            <span className="text-[rgba(55,75,92,1)] font-[Forte] font-normal whitespace-nowrap xl:text-[25px] md:text-[20px] sm:text-[18px] text-[15px] leading-7">
+            <span className="text-[rgba(55,75,92,1)] font-forte font-normal whitespace-nowrap xl:text-[25px] md:text-[20px] sm:text-[18px] text-[15px] leading-7">
               Online Learn
             </span>
           </a>
           <div className="flex items-center">
             <Link
               to={"#"}
-              className="mt-[29px] mb-3 w-[141px] h-[46px] font-bold xl:text-lg text-base font-[Lato] bg-[rgba(255,145,0,1)] py-3 text-white pl-[38px] pr-[39px] leading-none rounded-lg"
+              className="mt-[29px] mb-3 w-[141px] h-[46px] font-bold xl:text-lg text-base font-lato bg-[rgba(255,145,0,1)] py-3 text-white pl-[38px] pr-[39px] leading-none rounded-lg"
             >
               Contact
             </Link>
