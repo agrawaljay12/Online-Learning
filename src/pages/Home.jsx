@@ -12,7 +12,7 @@ const HomePage = () => {
   return (
     <>
       <div
-        className="relative overflow-x-clip bg-no-repeat bg-size-[auto_1668px]"
+        className="relative overflow-x-clip bg-no-repeat bg-[length:max(100%,1447px)_auto]"
         style={{ backgroundImage: `url(${Wave})` }}
       >
         <Header />

@@ -16,9 +16,10 @@ const OnlineLearning = () => {
           />
 
           {/* Heading: wraps cleanly on xs/sm, stays on one line from sm upwards */}
-          <h1 className="text-center font-libre font-normal text-[24px] sm:text-[30px] md:text-[34px] xl:text-[39px] leading-tight xl:leading-none w-full max-w-[578px] xl:w-[578px] h-auto xl:h-[48px] text-[rgba(55,75,92,1)] mx-auto xl:ml-[299px] xl:mr-[328.51px] mt-[17.48px]">
+          <h1 className="text-center font-libre font-normal text-[24px] sm:text-[30px] md:text-[34px] xl:text-[39px] leading-tight xl:leading-none w-full max-w-[578px] xl:max-w-none xl:w-[590px] xl:whitespace-nowrap h-auto xl:h-[48px] text-[rgba(55,75,92,1)] mx-auto xl:ml-[293px] xl:mr-0 mt-[17.48px]">
             Welcome to On <span className="block sm:inline">line learning</span>
           </h1>
+
 
           {/* Subtitle: removed fixed <br /> on mobile so text flows naturally */}
           <p className="font-libre text-center mt-[17.23px] mx-auto xl:ml-[147px] font-normal xl:text-[22px] md:text-[18px] sm:text-[14px] text-[12px] leading-normal xl:leading-none w-full max-w-[819px] xl:w-[819px] h-auto xl:h-[67px] text-[rgba(55,75,92,1)]">
