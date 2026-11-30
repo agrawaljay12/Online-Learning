@@ -20,7 +20,6 @@ const OnlineLearning = () => {
             Welcome to On <span className="block sm:inline">line learning</span>
           </h1>
 
-
           {/* Subtitle: removed fixed <br /> on mobile so text flows naturally */}
           <p className="font-libre text-center mt-[17.23px] mx-auto xl:ml-[147px] font-normal xl:text-[22px] md:text-[18px] sm:text-[14px] text-[12px] leading-normal xl:leading-none w-full max-w-[819px] xl:w-[819px] h-auto xl:h-[67px] text-[rgba(55,75,92,1)]">
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do

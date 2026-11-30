@@ -7,7 +7,7 @@ const Section = () => {
       <section className="overflow-x-clip">
         <div className="w-full max-w-[1114px] lg:max-w-none lg:w-[84.48vw] xl:w-full xl:max-w-[1114px] h-auto xl:h-[433px] lg:ml-[9.22vw] xl:ml-[126px] lg:mt-[6.44vw] xl:mt-[88px] md:mt-[70px] mt-[50px] flex lg:flex-row flex-col lg:gap-[5.72%] xl:gap-[66px] sm:gap-y-[50px] gap-y-10 lg:px-0 md:px-5 px-4 2xl:mx-auto">
           {/* left content */}
-          <div className="mx-auto lg:h-[264px] h-auto lg:mx-0 w-full text-center lg:text-left max-w-[499px] lg:max-w-none lg:w-[43.24%] lg:flex-none lg:min-w-0 xl:w-[499px] mt-[33px] lg:mt-[6.33%] xl:mt-[73px]">
+          <div className="mx-auto lg:h-[264px] h-auto lg:mx-0 w-full text-center lg:text-left max-w-[499px] lg:max-w-none lg:w-[44.24%] lg:flex-none lg:min-w-0 xl:w-[499px] mt-[33px] lg:mt-[6.33%] xl:mt-[73px]">
             <h1 className="font-lato w-full xl:w-[402px] block xl:leading-[43px] lg:leading-[3.15vw] md:leading-[39px] leading-[34px] text-[rgba(55,75,92,1)] font-normal xl:text-4xl lg:text-[2.635vw] md:text-3xl sm:text-2xl text-xl">
               New Learning Experience
             </h1>
@@ -18,7 +18,7 @@ const Section = () => {
               Lorem ipsum dolor sit amet, consectetur <br />
               adipiscing elit, sed do eiusmod tempor
             </p>
-            <button className="whitespace-nowrap w-full sm:w-[220px] lg:w-[16.1vw] xl:w-[220px] h-[54px] lg:h-[3.95vw] xl:h-[54px] font-bold text-lg lg:text-[1.318vw] xl:text-lg font-libre bg-[rgba(255,145,0,1)] pt-[15px] pb-[17px] lg:py-0 xl:pt-[15px] xl:pb-[17px] text-white pl-[48px] pr-[51px] lg:px-0 xl:pl-[48px] xl:pr-[51px] rounded-lg ml-[2px] mt-[38px] lg:mt-[2.78vw] xl:mt-[38px] mb-0">
+            <button className="whitespace-nowrap w-full sm:w-[220px] lg:w-[16.1vw] xl:w-[220px] h-[54px] lg:h-[3.95vw] xl:h-[54px] font-bold sm:text-lg text-[14px] font-libre bg-[rgba(255,145,0,1)] pt-[15px] pb-[17px] lg:py-0 xl:pt-[15px] xl:pb-[17px] text-white pl-[48px] pr-[51px] lg:px-0 xl:pl-[48px] xl:pr-[51px] rounded-lg ml-[2px] mt-[38px] lg:mt-[2.78vw] xl:mt-[38px] mb-0">
               Explore Now
             </button>
           </div>
