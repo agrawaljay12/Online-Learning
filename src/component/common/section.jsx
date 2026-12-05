@@ -18,13 +18,13 @@ const Section = () => {
               Lorem ipsum dolor sit amet, consectetur <br />
               adipiscing elit, sed do eiusmod tempor
             </p>
-            <button className="whitespace-nowrap w-full sm:w-[220px] lg:w-[16.1vw] xl:w-[220px] h-[54px] lg:h-[3.95vw] xl:h-[54px] font-bold sm:text-lg text-[14px] font-libre bg-[rgba(255,145,0,1)] pt-[15px] pb-[17px] lg:py-0 xl:pt-[15px] xl:pb-[17px] text-white pl-[48px] pr-[51px] lg:px-0 xl:pl-[48px] xl:pr-[51px] rounded-lg ml-[2px] mt-[38px] lg:mt-[2.78vw] xl:mt-[38px] mb-0">
+            <button className="cursor-pointer whitespace-nowrap w-full sm:w-[220px] lg:w-[16.1vw] xl:w-[220px] h-[54px] lg:h-[3.95vw] xl:h-[54px] font-bold sm:text-lg text-[14px] font-libre bg-[rgba(255,145,0,1)] pt-[15px] pb-[17px] lg:py-0 xl:pt-[15px] xl:pb-[17px] text-white pl-[48px] pr-[51px] lg:px-0 xl:pl-[48px] xl:pr-[51px] rounded-lg ml-[2px] mt-[38px] lg:mt-[2.78vw] xl:mt-[38px] mb-0">
               Explore Now
             </button>
           </div>
 
           {/* right content */}
-          <div className="w-full max-w-[288px] min-[375px]:max-w-[320px] sm:max-w-[549px] h-[300px] sm:h-[430px] lg:h-auto lg:w-[51.04%] lg:max-w-none lg:aspect-[589/433] lg:flex-none lg:min-w-0 xl:aspect-auto xl:w-[589px] mx-auto lg:mx-0 relative lg:mt-[6px] mt-0">
+          <div className="w-full max-w-[288px] min-[375px]:max-w-[320px] sm:max-w-[549px] h-[300px] sm:h-[430px] lg:h-auto lg:w-[53%] lg:max-w-none lg:aspect-[589/433] lg:flex-none lg:min-w-0 xl:aspect-auto xl:w-[589px] mx-auto lg:mx-0 relative lg:mt-[6px] mt-0">
             <img
               src={OnlineLearning}
               alt=""

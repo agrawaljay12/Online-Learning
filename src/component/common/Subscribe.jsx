@@ -69,7 +69,7 @@ const Subscribe = () => {
             />
             <button
               type="submit"
-              className="w-[100px] sm:w-[167px] h-[52px] sm:h-[69px] absolute top-0 pt-0 pb-0 sm:pt-[22px] sm:pb-[25px] px-0 sm:pl-[39.68px] sm:pr-[37.54px] text-[14px] sm:text-[18px]  leading-5 text-white right-0 xl:right-auto xl:left-[402px] font-normal bg-[rgba(255,145,0,1)] rounded-l-full rounded-r-full"
+              className=" cursor-pointer w-[100px] sm:w-[167px] h-[52px] sm:h-[69px] absolute top-0 pt-0 pb-0 sm:pt-[22px] sm:pb-[25px] px-0 sm:pl-[39.68px] sm:pr-[37.54px] text-[14px] sm:text-[18px]  leading-5 text-white right-0 xl:right-auto xl:left-[402px] font-normal bg-[rgba(255,145,0,1)] rounded-l-full rounded-r-full"
             >
               Subscribe
             </button>

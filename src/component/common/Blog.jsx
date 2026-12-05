@@ -13,7 +13,7 @@ const Blog = () => {
             <span className=" whitespace-nowrap w-full max-w-[273px] block mx-auto text-center  text-[rgba(55,75,92,1)] text-[28px] sm:text-[34px] xl:text-[36px] font-normal leading-[45px] pt-[17.18px]">
               Read Our Blog
             </span>
-            <p className="w-full max-w-[450px] mx-auto lg:ml-[247px] lg:mr-[240px] text-center  text-[rgba(55,75,92,1)] text-[14px] sm:text-[16px] font-normal leading-[20px] pt-[19.53px]">
+            <p className=" cursor-text w-full max-w-[450px] mx-auto lg:ml-[247px] lg:mr-[240px] text-center  text-[rgba(55,75,92,1)] text-[14px] sm:text-[16px] font-normal leading-[20px] pt-[19.53px]">
               Lorem ipsum dolor sit amet, consectetur adipiscing <br />
               elit sed do eiusmod tempor incididunt ut labore et <br /> dolore
               magna aliqua.
@@ -34,9 +34,9 @@ const Blog = () => {
                     elit sed <br />
                     do eiusmod.
                   </p>
-                  <span className=" whitespace-nowrap w-[79px] text-[rgba(55,75,92,1)] text-[14px] font-normal leading-[17px] pl-25 pr-25">
+                  <a href="#" className=" whitespace-nowrap w-[79px] text-[rgba(55,75,92,1)] text-[14px] font-normal leading-[17px] pl-25 pr-25">
                     Read More
-                  </span>
+                  </a>
                   <div className="border-t-2 mt-[11.5px] mb-[16.5px] ml-[121.5px] mr-[120.5px] border-[rgba(0,219,208,1)]"></div>
                 </div>
               ))}
