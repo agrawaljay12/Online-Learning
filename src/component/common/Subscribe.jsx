@@ -47,7 +47,9 @@ const Subscribe = () => {
             eiusmod tempor incididunt ut labore et dolore magna aliqua.
           </p>
           {error && (
-            <p className="text-red-500 text-sm text-center py-0.5">{error}</p>
+            <p role="alert" className="text-red-500 text-sm text-center py-0.5">
+              {error}
+            </p>
           )}
           {success && (
             <p
@@ -65,14 +67,15 @@ const Subscribe = () => {
             <input
               type="email"
               placeholder="Enter your email address"
-              className="pt-0 pb-0 sm:pt-[22px] sm:pb-[25px] pl-5 sm:pl-[39.68px] pr-[110px] sm:pr-[180px] xl:pr-[299.32px] text-[12px] sm:text-[18px]  leading-none font-normal w-full h-[52px] sm:h-[69px] text-[rgba(55,75,92,1)] bg-[rgba(246,245,241,1)] rounded-l-full rounded-r-full outline-none"
+              className="focus-visible:ring-2 focus-visible:ring-[rgba(255,145,0,1)] focus-visible:ring-offset-2 pt-0 pb-0 sm:pt-[22px] sm:pb-[25px] pl-5 sm:pl-[39.68px] pr-[110px] sm:pr-[180px] xl:pr-[299.32px] text-[12px] sm:text-[18px]  leading-none font-normal w-full h-[52px] sm:h-[69px] text-[rgba(55,75,92,1)] bg-[rgba(246,245,241,1)] rounded-l-full rounded-r-full"
               onChange={handlechange}
               value={email}
               aria-label="Email address"
+              aria-invalid
             />
             <button
               type="submit"
-              className=" cursor-pointer w-[100px] sm:w-[167px] h-[52px] sm:h-[69px] absolute top-0 pt-0 pb-0 sm:pt-[22px] sm:pb-[25px] px-0 sm:pl-[39.68px] sm:pr-[37.54px] text-[14px] sm:text-[18px]  leading-5 text-white right-0 xl:right-auto xl:left-[402px] font-normal bg-[rgba(255,145,0,1)] rounded-l-full rounded-r-full"
+              className=" cursor-pointer w-[100px] sm:w-[167px] h-[52px] sm:h-[69px] absolute top-0 pt-0 pb-0 sm:pt-[22px] sm:pb-[25px] px-0 sm:pl-[39.68px] sm:pr-[37.54px] text-[14px] sm:text-[18px]  leading-5 text-white right-0 xl:right-auto xl:left-[402px] font-normal bg-[rgba(255,145,0,1)] rounded-l-full rounded-r-full outline-none"
             >
               Subscribe
             </button>

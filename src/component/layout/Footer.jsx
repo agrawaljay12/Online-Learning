@@ -11,7 +11,7 @@ const Footer = () => {
       <footer className="overflow-x-clip">
         <div
           style={{ backgroundImage: `url(${FooterBackground})` }}
-          className="w-full max-w-[1843.79px] mx-auto h-[395px] bg-cover bg-no-repeat h-auto sm:mt-10 lg:mt-20 xl:mt-[97.84px] text-white"
+          className="w-full max-w-[1843.79px] mx-auto  bg-cover bg-no-repeat h-auto sm:mt-10 lg:mt-20 xl:mt-[97.84px] text-white"
         >
           <div className="grid xl:grid-cols-[488.5px_197px_218.5px_183.79px] lg:grid-cols-4 md:grid-cols-2 grid-cols-1 gap-y-8 xl:gap-y-0 min-h-0 xl:self-start lg:justify-items-center xl:justify-items-start px-6 sm:px-10 pt-0 md:pt-10 xl:pt-0 xl:px-0 xl:ml-[139px] text-[rgba(251,251,251,1)] pb-10 ">
             {/* logo section */}
@@ -55,7 +55,7 @@ const Footer = () => {
                   <a href="#">Contact Us</a>
                 </li>
                 <li className="mt-[18px] text-[rgba(255,255,255,1)]  font-normal text-[14px] leading-[17px]">
-                  <a href="#">Term of Service</a>
+                  <a href="#">Terms of Service</a>
                 </li>
               </ul>
             </div>

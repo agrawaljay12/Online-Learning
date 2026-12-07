@@ -1,5 +1,5 @@
-import Blog from "../component/common/Blog";
-import Book from "../component/common/Books";
+import Blog from "../component/common/Blogs";
+import Books from "../component/common/Books";
 import OnlineLearning from "../component/common/OnlineLearning";
 import Section from "../component/common/section";
 import Subscribe from "../component/common/Subscribe";
@@ -26,7 +26,7 @@ const HomePage = () => {
         </div>
         <OnlineLearning />
         <Testimonial />
-        <Book />
+        <Books />
         <Subscribe />
         <div className="hidden lg:block absolute xl:top-[2263px] rotate-190 lg:top-[2450px] right-[-111.98px] 2xl:right-0 w-[186.9px] xl:h-[166.42px] lg:h-[100px] rounded-l-full border-t-4 border-l-4 border-b-4 border-[rgba(245,145,0,1)] divide-y-1 divide-[rgba(204,204,204,1)] bg-[rgba(246,245,241,1)]">
           <div className="h-1/5 w-[137.27px] ml-auto"></div>

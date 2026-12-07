@@ -6,10 +6,10 @@ const Slides = [
     id: 1,
     invertedimage: InvertedComma,
     image: Client,
-    name: "Jane Deo",
+    name: "Jane Doe",
     rating: 5,
     description:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt\n ut labore et dolore magna aliqua.Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed \n do eiusmod tempor. ",
+      "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor. ",
   },
   {
     id: 2,
@@ -18,7 +18,7 @@ const Slides = [
     name: "John Doe",
     rating: 5,
     description:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt\n ut labore et dolore magna aliqua.Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed \n do eiusmod tempor. ",
+      "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor. ",
   },
   {
     id: 3,
@@ -27,7 +27,7 @@ const Slides = [
     name: "Jane Doe",
     rating: 4,
     description:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt\n ut labore et dolore magna aliqua.Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed \n do eiusmod tempor. ",
+      "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor. ",
   },
   {
     id: 4,
@@ -36,7 +36,7 @@ const Slides = [
     name: "Jane Doe",
     rating: 3,
     description:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt\n ut labore et dolore magna aliqua.Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed \n do eiusmod tempor. ",
+      "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed  do eiusmod tempor. ",
   },
 ];
 
@@ -60,7 +60,7 @@ const Testimonial = () => {
               alt="Client"
               className="block mx-auto lg:mx-0 lg:ml-[321px] mt-[23.74px]"
             />
-            <h3 className="whitespace-nowrap text-center font-libre font-normal xl:text-[26px] md:text-[22px] sm:text-[20px] text-[18px] leading-[32px] w-full lg:text-left lg:ml-[329px] mt-[16.93px] lg:w-[119px] mt-[16.93px]">
+            <h3 className="text-[rgba(55,75,92,1)] whitespace-nowrap text-center font-libre font-normal xl:text-[26px] md:text-[22px] sm:text-[20px] text-[18px] leading-[32px] w-full lg:text-left lg:ml-[329px] mt-[16.93px] lg:w-[119px]">
               {currentIndex.name}
             </h3>
             <div
@@ -80,7 +80,7 @@ const Testimonial = () => {
                 </div>
               ))}
             </div>
-            <p className=" mt-[23px] text-center text-[rgba(55,75,92,1)] font-libre font-normal xl:text-[16px] md:text-[14px] sm:text-[12px] text-[10px] leading-none xl:w-[759px] w-full xl:h-[95px] h-auto lg:mr-[21px] lg:ml-[1px]">
+            <p className="lg:whitespace-pre-line mt-[23px] text-center text-[rgba(55,75,92,1)] font-libre font-normal text-sm xl:text-base leading-relaxed xl:w-[759px] w-full xl:h-[95px] h-auto lg:mr-[21px] lg:ml-[1px]">
               {currentIndex.description}
             </p>
             <div className="flex justify-center lg:justify-start mb-10 lg:mb-[60px] lg:ml-[348px] lg:mr-[367px] mt-[31px] w-full lg:w-[125.89px] h-[19.89px] gap-1.5 rounded-full">

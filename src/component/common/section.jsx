@@ -18,7 +18,7 @@ const Section = () => {
               Lorem ipsum dolor sit amet, consectetur <br />
               adipiscing elit, sed do eiusmod tempor
             </p>
-            <button className="cursor-pointer whitespace-nowrap w-full sm:w-[220px] lg:w-[16.1vw] xl:w-[220px] h-[54px] lg:h-[3.95vw] xl:h-[54px] font-bold sm:text-lg text-[14px] font-libre bg-[rgba(255,145,0,1)] pt-[15px] pb-[17px] lg:py-0 xl:pt-[15px] xl:pb-[17px] text-white pl-[48px] pr-[51px] lg:px-0 xl:pl-[48px] xl:pr-[51px] rounded-lg ml-[2px] mt-[38px] lg:mt-[2.78vw] xl:mt-[38px] mb-0">
+            <button className="cursor-pointer whitespace-nowrap w-full lg:w-[16.1vw] xl:w-[220px] h-[54px] lg:h-[3.95vw] xl:h-[54px] font-bold sm:text-lg text-[14px] font-libre bg-[rgba(255,145,0,1)] pt-[15px] pb-[17px] lg:py-0 xl:pt-[15px] xl:pb-[17px] text-white pl-[48px] pr-[51px] lg:px-0 xl:pl-[48px] xl:pr-[51px] rounded-lg ml-[2px] mt-[38px] lg:mt-[2.78vw] xl:mt-[38px] mb-0">
               Explore Now
             </button>
           </div>

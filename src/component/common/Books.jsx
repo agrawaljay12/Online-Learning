@@ -1,4 +1,4 @@
-const Book = () => {
+const Books = () => {
   return (
     <>
       <section className="overflow-x-clip">
@@ -38,4 +38,4 @@ const Book = () => {
   );
 };
 
-export default Book;
+export default Books;

@@ -1,7 +1,7 @@
 import HeaderLogo from "../../assets/image/HeaderLogo.png";
 import Library from "../../assets/image/Library.png";
 
-const Blog = () => {
+const Blogs = () => {
   const margins = ["mt-[11.53px]", "mt-[12.53px]", "mt-[12.53px]"];
 
   return (
@@ -10,9 +10,9 @@ const Blog = () => {
         <div className="w-full max-w-[1015px] xl:ml-[188px] 2xl:mx-auto lg:w-auto xl:w-full  xl:mr-[163px] mt-16 sm:mt-24 xl:mt-[133px] mx-auto px-4 sm:px-6 lg:px-0 font-libre">
           <img src={HeaderLogo} alt="" className="block mx-auto" />
           <div className="mx-auto font-libre">
-            <span className=" whitespace-nowrap w-full max-w-[273px] block mx-auto text-center  text-[rgba(55,75,92,1)] text-[28px] sm:text-[34px] xl:text-[36px] font-normal leading-[45px] pt-[17.18px]">
+            <h1 className=" whitespace-nowrap w-full max-w-[273px] block mx-auto text-center  text-[rgba(55,75,92,1)] text-[28px] sm:text-[34px] xl:text-[36px] font-normal leading-[45px] pt-[17.18px]">
               Read Our Blog
-            </span>
+            </h1>
             <p className=" cursor-text w-full max-w-[450px] mx-auto lg:ml-[247px] lg:mr-[240px] text-center  text-[rgba(55,75,92,1)] text-[14px] sm:text-[16px] font-normal leading-[20px] pt-[19.53px]">
               Lorem ipsum dolor sit amet, consectetur adipiscing <br />
               elit sed do eiusmod tempor incididunt ut labore et <br /> dolore
@@ -51,4 +51,4 @@ const Blog = () => {
   );
 };
 
-export default Blog;
+export default Blogs;
