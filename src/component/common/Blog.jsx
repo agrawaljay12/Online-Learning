@@ -23,7 +23,7 @@ const Blog = () => {
               {margins.map((marginclass, index) => (
                 <div
                   key={index}
-                  className={`w-full max-w-[278px] mx-auto bg-white shadow-lg rounded-xl border-[2px] border-white ${marginclass}`}
+                  className={`w-full max-w-[278px] mx-auto bg-white shadow-lg rounded-3xl border-[2px] border-white ${marginclass}`}
                 >
                   <img src={Library} alt="" className="w-[278px] h-[195px]" />
                   <span className="block whitespace-nowrap text-[rgba(214,126,9,1)] text-[18px] font-normal leading-[22px] pt-[21.47px] pl-[73.67px] pr-[73.33px]">
@@ -34,7 +34,10 @@ const Blog = () => {
                     elit sed <br />
                     do eiusmod.
                   </p>
-                  <a href="#" className=" whitespace-nowrap w-[79px] text-[rgba(55,75,92,1)] text-[14px] font-normal leading-[17px] pl-25 pr-25">
+                  <a
+                    href="#"
+                    className=" whitespace-nowrap w-[79px] text-[rgba(55,75,92,1)] text-[14px] font-normal leading-[17px] pl-25 pr-25"
+                  >
                     Read More
                   </a>
                   <div className="border-t-2 mt-[11.5px] mb-[16.5px] ml-[121.5px] mr-[120.5px] border-[rgba(0,219,208,1)]"></div>

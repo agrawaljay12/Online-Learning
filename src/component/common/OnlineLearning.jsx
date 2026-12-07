@@ -45,7 +45,7 @@ const OnlineLearning = () => {
             </div>
 
             {/* second */}
-            <div className="w-[262.51px] max-w-full h-[304.8px] bg-[rgba(255,145,0,1)] border-dashed border-[rgba(55,75,92,1)] border-[0.5px] rounded-4xl">
+            <div className="w-[262.51px] max-w-full h-[304.8px] bg-[rgba(255,145,0,1)] border border-[rgba(255,255,255,1)] border-[0.5px] rounded-4xl">
               <img
                 src={Girl1}
                 alt="Girl"

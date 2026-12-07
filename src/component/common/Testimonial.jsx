@@ -7,7 +7,7 @@ const Slides = [
     invertedimage: InvertedComma,
     image: Client,
     name: "Jane Deo",
-    rating: 4,
+    rating: 5,
     description:
       "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt\n ut labore et dolore magna aliqua.Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed \n do eiusmod tempor. ",
   },
@@ -68,7 +68,7 @@ const Testimonial = () => {
               aria-label={`${currentIndex.rating} out of 5 stars`}
             >
               {[1, 2, 3, 4, 5].map((_, index) => (
-                <span
+                <div
                   key={index}
                   className={
                     index < currentIndex.rating
@@ -77,7 +77,7 @@ const Testimonial = () => {
                   }
                 >
                   ☆
-                </span>
+                </div>
               ))}
             </div>
             <p className=" mt-[23px] text-center text-[rgba(55,75,92,1)] font-libre font-normal xl:text-[16px] md:text-[14px] sm:text-[12px] text-[10px] leading-none xl:w-[759px] w-full xl:h-[95px] h-auto lg:mr-[21px] lg:ml-[1px]">

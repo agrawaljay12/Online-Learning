@@ -29,7 +29,7 @@ const Subscribe = () => {
     if (!validationError) {
       setemail("");
       setsuccess(true);
-    }else{
+    } else {
       setsuccess(false);
     }
   };
@@ -50,7 +50,10 @@ const Subscribe = () => {
             <p className="text-red-500 text-sm text-center py-0.5">{error}</p>
           )}
           {success && (
-            <p role="status" className="text-green-600 text-sm text-center py-0.5">
+            <p
+              role="status"
+              className="text-green-600 text-sm text-center py-0.5"
+            >
               Thank you for subscribing!
             </p>
           )}
@@ -62,7 +65,7 @@ const Subscribe = () => {
             <input
               type="email"
               placeholder="Enter your email address"
-              className="pt-0 pb-0 sm:pt-[22px] sm:pb-[25px] pl-5 sm:pl-[39.68px] pr-[110px] sm:pr-[180px] xl:pr-[299.32px] text-[14px] sm:text-[18px]  leading-none font-normal w-full h-[52px] sm:h-[69px] text-[rgba(55,75,92,1)] bg-[rgba(246,245,241,1)] rounded-l-full rounded-r-full outline-none"
+              className="pt-0 pb-0 sm:pt-[22px] sm:pb-[25px] pl-5 sm:pl-[39.68px] pr-[110px] sm:pr-[180px] xl:pr-[299.32px] text-[12px] sm:text-[18px]  leading-none font-normal w-full h-[52px] sm:h-[69px] text-[rgba(55,75,92,1)] bg-[rgba(246,245,241,1)] rounded-l-full rounded-r-full outline-none"
               onChange={handlechange}
               value={email}
               aria-label="Email address"
